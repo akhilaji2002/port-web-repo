@@ -1,0 +1,66 @@
+======================================================================
+                           AKHIL AJI
+======================================================================
+Phone: +91 8590848467 | Email: akhilaji9422@gmail.com
+LinkedIn: http://www.linkedin.com/in/akhil-aji-841098298
+Location: Idukki, Kerala, India
+======================================================================
+
+PROFILE
+----------------------------------------------------------------------
+Java Full-Stack Developer (MCA) with a strong background in backend 
+systems and a well-established creative production practice - including 
+UI/UX design and interface creation. Brings a structured, analytical 
+approach to managing social media trends, short-form video editing, and 
+campaign analytics combined with deep technical expertise in building and 
+scaling robust backend architectures and crafting intuitive user 
+interfaces. Eager to use a technical, data-driven mindset to optimize 
+content performance and design engaging cross-platform visuals.
+
+
+TECHNICAL SKILLS
+----------------------------------------------------------------------
+* Backend:            Java Spring Boot, Hibernate, MVC
+* Frontend:           Html5, CSS3, JavaScript, JSF
+* Platforms:          Eclipse IDE, VS Code, Git
+* UI/UX Design:       Canva, Figma, Adobe Photoshop, Picsart
+* Database:           MySQL, SQL
+
+
+EXPERIENCE
+----------------------------------------------------------------------
+JAVA FULL STACK DEVELOPER
+Telious Technologies | Infopark, Kochi, India
+Period: Jun 2025 – Present
+* Designing and implementing multi-threaded microservices.
+* Leading migration of database protocols and modernizing API layers.
+* Implementing high-throughput network handlers and distributed caches.
+
+
+EDUCATION
+----------------------------------------------------------------------
+* Master of Computer Applications (MCA)
+  Union Christian College, Aluva 
+  Oct 2022 – Apr 2024
+
+* Bsc. Electronics
+  NSS College Rajakumary, Idukki
+  Jul 2019 – Mar 2022
+
+* Plus Two (Higher Secondary)
+  Mar Basil HSS Senapathy, Idukki
+  Jun 2017 – Mar 2019
+
+* SSLC (Secondary School Leaving Certificate)
+  Mar Basil HSS Senapathy, Idukki
+  Jun 2016 – Mar 2017
+
+
+CERTIFICATIONS
+----------------------------------------------------------------------
+* NPTEL IIT Madras Online Certification: DataBase Management System.
+* JAVA FULL STACK Course: Qspiders, Kochi.
+
+======================================================================
+Generated from Akhil Aji's Digital Portfolio.
+======================================================================
